@@ -14,5 +14,5 @@
   <rect x="0.75" y="0.75" width="1098.5" height="90.5" rx="17.25" fill="none" stroke="#1E2D45"/>
   <rect x="0" y="89" width="1100" height="3" fill="url(#accent)"/>
   <text x="550" y="40" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3.5">LET'S BUILD RELIABLE.</text>
-  <text x="550" y="66" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.4">Bandung  |  Java  |  Spring  |  React  |  TypeScript</text>
+  <text x="550" y="66" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.4">Jakarta  |  Java  |  Spring  |  Go  |  React  |  TypeScript</text>
 </svg>
