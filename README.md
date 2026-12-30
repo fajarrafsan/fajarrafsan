@@ -1,23 +1,13 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Fajar Rafsan, fullstack developer di Jakarta. Java, Spring Boot, Go, React, TypeScript." width="100%" />
+  <img src="./assets/header.svg" alt="Fajar Rafsan, fullstack developer di Jakarta. Latar akuntansi, membangun aplikasi dengan Java, Spring Boot, Go, React, dan TypeScript." width="100%" />
 </div>
 
 <br />
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=3400&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Fullstack+Developer+based+in+Jakarta;Java+%C2%B7+Spring+Boot+%C2%B7+Go+%C2%B7+React+%C2%B7+TypeScript;Accounting+precision%2C+engineering+system" alt="Judul berjalan: fullstack developer di Jakarta" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=fajarrafsan&label=Profile%20views&color=38bdf8&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/location-Jakarta%2C%20ID-0ea5e9?style=flat-square&labelColor=070B12" alt="Jakarta" />
-  <img src="https://img.shields.io/badge/status-open%20to%20work%20%26%20freelance-34d399?style=flat-square&labelColor=070B12" alt="Open to work" />
-</div>
-
 <p align="center">
-  <a href="https://fajarrafsan.my.id"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=070B12" alt="Portfolio" /></a>
-  <a href="mailto:fajar.rafsan02@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B12" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/fajar-rafsan-80822b394"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=070B12" alt="LinkedIn" /></a>
+  <a href="https://fajarrafsan.my.id"><img src="https://img.shields.io/badge/Portofolio-fajarrafsan.my.id-2F7D62?style=for-the-badge&labelColor=0F3B2E" alt="Portofolio" /></a>
+  <a href="https://www.linkedin.com/in/fajar-rafsan-80822b394"><img src="https://img.shields.io/badge/LinkedIn-Fajar%20Rafsan-2F7D62?style=for-the-badge&labelColor=0F3B2E" alt="LinkedIn" /></a>
+  <a href="mailto:fajar.rafsan02@gmail.com"><img src="https://img.shields.io/badge/Email-Kirim%20pesan-2F7D62?style=for-the-badge&labelColor=0F3B2E" alt="Email" /></a>
 </p>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -29,8 +19,6 @@ Saya **Fajar Rafsan**, fullstack developer di Jakarta. Saya membangun aplikasi d
 Latar belakang saya **akuntansi**, jadi saya terbiasa dengan data yang harus seimbang dan bisa ditelusuri. Dua proyek di bawah, GlowMarket dan SIA, mencatat transaksi ke jurnal double-entry.
 
 Saya terbuka untuk pekerjaan backend atau fullstack, dan juga proyek website lepas.
-
-<img src="./assets/now.svg" alt="Fokus saat ini: backend Java dan Go, terbuka untuk pekerjaan dan proyek website" width="100%" />
 
 ### Cara saya membangun
 
@@ -214,13 +202,8 @@ Grafik di bawah ini diperbarui otomatis tiap 12 jam oleh workflow di repositori 
 
 ## Hubungi saya
 
-Terbuka untuk pekerjaan backend atau fullstack, dan proyek website lepas.
-
-<p align="center">
-  <a href="mailto:fajar.rafsan02@gmail.com"><img src="https://img.shields.io/badge/fajar.rafsan02%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B12" alt="Email Fajar Rafsan" /></a>
-  <a href="https://fajarrafsan.my.id"><img src="https://img.shields.io/badge/Portfolio-fajarrafsan.my.id-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=070B12" alt="Portfolio" /></a>
-</p>
+Terbuka untuk pekerjaan backend atau fullstack, dan proyek website lepas. Kirim email ke [fajar.rafsan02@gmail.com](mailto:fajar.rafsan02@gmail.com) atau lewat [LinkedIn](https://www.linkedin.com/in/fajar-rafsan-80822b394).
 
 <a href="https://fajarrafsan.my.id">
-  <img src="./assets/footer.svg" alt="Let's build reliable systems." width="100%" />
+  <img src="./assets/footer.svg" alt="Ada proyek atau lowongan? Mari ngobrol. fajarrafsan.my.id" width="100%" />
 </a>
